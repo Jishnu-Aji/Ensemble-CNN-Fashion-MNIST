@@ -146,10 +146,4 @@ This experiment demonstrates how ensemble learning combines predictions from mul
 6. Evaluate both models.
 7. Generate the accuracy comparison and prediction visualizations.
 
-## Author
 
-Jishnu Aji
-
-## Project Task
-
-Task 11 - Ensemble CNN for Fashion-MNIST Classification
